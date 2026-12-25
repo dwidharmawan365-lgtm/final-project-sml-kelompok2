@@ -1,0 +1,62 @@
+model:
+  backbone: "microsoft/mdeberta-v3-base"
+  hf_revision: "a0484667b22365f84929a935b5e50a51f71f159d"
+  hidden_size: 768
+  num_labels: 3
+  precision: "fp32"  # FP16 causes NaN losses on mDeBERTa-v3
+
+dataset:
+  name: "NusaX-Sentiment"
+  base_url: "https://raw.githubusercontent.com/IndoNLP/nusax/main/datasets/sentiment"
+  license: "CC BY-SA 4.0"
+  iso_to_folder:
+    ace: "acehnese"
+    ban: "balinese"
+    bjn: "banjarese"
+    bug: "buginese"
+    jav: "javanese"
+    mad: "madurese"
+    min: "minangkabau"
+    nij: "ngaju"
+    sun: "sundanese"
+    bbc: "toba_batak"
+  label_map:
+    negative: 0
+    neutral: 1
+    positive: 2
+  splits:
+    train_per_lang: 500
+    val_per_lang: 100
+    test_per_lang: 400
+
+pruning:
+  v_spec_size: 422  # 5 core control + 256 BYTE fallback + 161 train/ASCII single-char
+  budgets: [2000, 5000, 8000]
+  keep_all_observed_k: 9918
+  fpoap_default_gamma: 1.5
+  ablation_k: 5000
+  ablation_gammas: [1.0, 1.5, 2.0]
+  ablation_orders: ["descending", "ascending", "random"]
+
+training:
+  seeds: [42, 100, 2026, 7, 999]
+  optimizer: "AdamW"
+  learning_rate: 4.0e-5
+  adam_epsilon: 1.0e-6
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  epochs: 6
+  train_batch_size: 32
+  eval_batch_size: 64
+  max_seq_length: 96
+  lr_scheduler: "linear"
+  warmup_ratio: 0.10
+  selection_metric: "val_macro_f1"
+
+evaluation:
+  bootstrap_resamples: 10000
+  alpha: 0.05
+  multiple_comparison_correction: "holm-bonferroni"
+  latency_warmup_passes: 10
+  latency_timed_passes: 100
+  latency_batch_size: 1

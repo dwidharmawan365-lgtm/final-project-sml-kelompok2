@@ -1,0 +1,318 @@
+idx,lang,text,gold,pred_full,pred_fpoap_2k
+9,ace,Meunyo tajak u The Peak memang terasa leupah jioh dari pusat Kota Bandung dan jalanjih yang agak peuget mumang ngon jalan ubit nyang meuputa-puta. Tapi mungkin cit gata hana akan sesat sebab karap bak tip keumeuwet na tanda rot untuk jak u The Peak. Tempat jih leupah lagak keu gata yang mita suasana malam yang romantis ngon pemandangan malam kota yang cukop indah.,Positive,Positive,Negative
+13,ace,Le hai nyang jeuet tanyoe pubuet tapasoe watee kosong.,Neutral,Neutral,Negative
+31,ace,Jih biasa jibloe tisu paseo,Neutral,Neutral,Negative
+42,ace,"Lon hireuen cit, ureueng dukung tokoh nyan rap bandum saban nyang jeuet cit teumeunak, fitnah, haba gasa, sipreuek haba sulet, emosi, Pikeran nyang get han tom jingui.",Negative,Negative,Neutral
+56,ace,"Mangat dna lumayan, tapi yum mehai karena porsi  jih agak dit. Na pilihan Infused kangen water yang sep untuk 4 (peut) droe ureng",Positive,Positive,Negative
+61,ace,"Pajoh gaki kameng pha nyang limpok dan cukop raya untuk ukuran sedang, pah keu sidroe ureueng, pajoh tanpa bu, ngon eh te limo. Segar tapi na kureueng teumpatjih meuasap, ya nan mantong pih kameng panggang heheheh",Positive,Positive,Negative
+81,ace,Tanyoe kan sama-sama saling membenci ka 4 (peut) thon.,Negative,Negative,Neutral
+82,ace,Abu kamoe biasa jih pakek semir sipatu kiwi,Neutral,Neutral,Negative
+97,ace,Loen hana kecewa ngen produk Apel,Positive,Positive,Neutral
+121,ace,"Tot ju Pak, priek-priek laju persatuan ngon kesatuan Indonesia ngon retorika Droeneuh.",Negative,Negative,Neutral
+171,ace,"Bagi droeneuh yang mita resto yang suasana jih romantis, hana salah lee neujak ju keuno. Dan meunye rendah droe pas-pasan neu pesan mateng yang ringan-ringan. Bke tekecoh ngen gamba bak buku menu menye haek menyesai. Menu Sukinya lebih geut tapi lagee jih kupue jak juoh-jouh macet tulo keuno cuma untuk mita nyan. Di kota sang lebih geut lagee jih. Pemandangan Jogja malam jih mantap.",Negative,Negative,Positive
+217,ace,"Botol UC 1000 (siribee) that payah bak ta buka nah, peuget saket jaroe.",Negative,Negative,Neutral
+223,ace,Teumpatjih unik. Sirang taseumajoh lale tanyoe ngon teumpat nyang unik. Le kayee-kayee ngon galleryjih. Keu aneuk bek gundah. Na ayeuem aneuk miet. Jadi taseumajoh leubeh santai.,Positive,Positive,Negative
+234,ace,Loen meurempek ngen jih diasarama yang kamoe tingga watee jeut ke mahasiswa dilee,Neutral,Neutral,Negative
+255,ace,"Oke, ka lon kirem rot pesan langsong",Neutral,Neutral,Negative
+265,ace,Lon maken banci keu JNE sebab sabe telat dikirem,Negative,Negative,Neutral
+274,ace,"Youtube that manfaat. Jeuet kalon film, deungo lagu, jeuet cit keu teumpat meurunoe.",Positive,Positive,Negative
+296,ace,Paket ka diteurimong. Teulah biok sebab nyang dipeusan wareuna itam tapi nyang dikirem wareuna kuneng.,Negative,Negative,Neutral
+298,ace,Ta eu sinetron mantong ka eu haba sulet nyang dipeugah-peugah,Negative,Negative,Neutral
+310,ace,"Ka lheuh lon kirem pesan langsungjih, ci neutulong eu beu sigra.",Neutral,Neutral,Negative
+318,ace,"Pakon jeuet jibiyeue bangunan di ateuh krueng, bak jalan dari rumoh saket u pasar Cinayom, aneh.",Negative,Negative,Neutral
+333,ace,Le that bajee ngon siluweue nyang dimeukat bak matahari mal.,Neutral,Neutral,Positive
+348,ace,"Lon kesal sejak febuari ditelepon tiep uroe dari mnctv. Lon hantom langganan, meuploh go lon klarifikasi",Negative,Negative,Neutral
+349,ace,"That le peue kateupeue kah mat, Hana peue kajak ceuramah, Ceuramah droeneuh sisat.",Negative,Negative,Neutral
+353,ace,"Kareuna skate park nyoe jikeulileng teumpat meusapat nyang asik, lon hana meunyum bosan",Positive,Positive,Negative
+371,ace,Beuthatpih jinoe yumjih ka jiek tapi beu neupateh meunyo peusan nasi padang pate di singgalang jaya porsijih le that. Trok jinoe teumpat nyoe mantong jeuet salah saboh teumpat masakan padang favorit lon.,Positive,Positive,Neutral
+382,ace,"Nyankeuh meunan, keusadaran tanggong jaweueb mahasiswa jinoe kureueng that. Le hana tanggong jaweueb ngon peue nyang ka jeuet keu tugahjih.",Negative,Negative,Positive
+406,ban,Rahajeng sanja timpal. jani sedek kalaksananyang pemeliharaan dadine meakses,Neutral,Neutral,Negative
+416,ban,"Anyar tur wenten, 5 sekat ajengan tengai kotak kotak ajengan yooyee kotak bekel anti bocor 590",Neutral,Neutral,Negative
+433,ban,"Cukup aluh ngalih lokasi ene, tinggal ngikutin gen arah ka tengah kota. Nyanan ring kiri jalan nepukin parkiran mobil ane cukup liu, ditu be tongos kafe ne. Asanne kafe ene mula kapah suung, liu pesan pengunjung.",Positive,Positive,Negative
+442,ban,"Tiang mase bingung niki, pendukung tokoh punika hampir samian bisanne misuh-misuh, mapisuna, munyi-munyi kasar, nyebarang munyi-munyi ane nguluk-nguluk, ngutamayang emosi, pamineh sehat nenten kamargiang. ",Negative,Negative,Positive
+449,ban,"Aplikasi google maps maguna sajan, tiang puas nganggen punika!",Positive,Positive,Negative
+450,ban,"Untuk malam minggu ditu pasangan baanga tongos ane sing nyaman, krana dugas anak liwat ditu tongos iranga ongget-ongget, lebih tepatne mesib sekadi warung sisin jalan. Sing manut teken pengargan ajengan ane kasajiang, sepatutne pasangan masih baanga tongos ane luung boya ngawag nerima tamu lan ngejang ring tongos care keto.",Negative,Negative,Positive
+470,ban,"Pinanggal 12 februari punika ulang tahun tunangan tiyang, lan tiyang ngajak ia ngajeng di sebuah restoran ane terkenal ring surabaya. Tiyang lakar ngemaang kado ulang tahun ajak ngajeng ane jaan ditu. Nanging. Dugas ento tiyang teka kira kira jam setengah 3. Tongos penuh dadine iraga musti ngantiang. Daftar tunggu dugase ento sekitar 4 meja.",Neutral,Neutral,Negative
+493,ban,Sepatut ne galah sirep sekirang-kirangne limang jam,Neutral,Neutral,Negative
+510,ban,Mantuka ring bli/mbok admin tolong naeeeeeeee bales pesan langsung tiyang,Neutral,Neutral,Negative
+521,ban,"Tunjel terus pak, besbes gen persatuan dan kesatuan Indonesia ajak retorika ragane.  ",Negative,Negative,Neutral
+545,ban,Kfc Palembang Square sesai dadi penyelamat dugas seduk dugas tiyang nginep di sekitaran hotel di lokasi ento. Makejang anak demen kfc. Dadine. Kcf di tongos ene menyegarakan ragane untuk mesen dugas ragane seduk di tengah hotel.,Positive,Positive,Negative
+550,ban,Doh ring narkoba asapunika silih sinunggil cara sane dados keanggen ring ngemenekang kualitas anak  bangsa,Neutral,Neutral,Negative
+577,ban,"Bandung kasub dadi tongos produksi tahu lokal kualitas prima, salah satu ane paling luung dadi alih di warung telaga. Ia ngelah pabrik padidi di jalan Jendral Sudirman, nanging masih ngembangin bisnisne dadi sajian kuliner. Ada macem-macem pilihan sajian tahu. Karekomendasiang sajan bagi pecinta ajengan.",Positive,Positive,Neutral
+580,ban,Tiyang maasa terganggu ningalin parkiran mobil anak ngempetin jalan umum.,Negative,Negative,Neutral
+587,ban,Musim ujan cara kene sabilang ujan pasti ten tenang jejeh blabar. ,Negative,Negative,Neutral
+594,ban,Anggon laurier double pas lakar sirep dugase mens apang tusing bocor,Neutral,Neutral,Positive
+623,ban,"Genah ne unik, sambilang ngajeng taler nyingakin genah sane mekejang unik. Liu kayu lan galerine. Yen anak alit sampunang kuatir. Wenten plalianan anak alitne. Nike sane ngranayang dados santai.",Positive,Positive,Negative
+625,ban,Telepon genggamne usak dugas pertama  kaidupin ,Negative,Negative,Neutral
+630,ban,"Ajinne bes mael, padahal ajengan sane kaadol makanan indonesia umumne. Padahal untuk ngerasayang ajengan sejenis ring tongos sane lianan joh mudahan. Nasi goreng gen dini mael sajan sajan! Gedeg.",Negative,Negative,Positive
+655,ban,Oke. Suba tiyang kirim via pesan langsung. ,Neutral,Neutral,Negative
+674,ban,"Youtube liu sajan manfaatne. Dadi mebalih film, ningehang lagu, kadang untuk melajah. ",Positive,Positive,Negative
+684,ban,Gedeg gen ajak tingkah ne nyinyir lan makelompok asibakan.,Negative,Negative,Neutral
+696,ban,Paket suba katerima. Abedik kuciwa krana mesen warna selem kirimina warna kuning. ,Negative,Negative,Neutral
+698,ban,Mebalih sinetron uba mulai won apa buin mebalih isu bogbog ane keramalin.,Negative,Negative,Neutral
+707,ban,"Kang, jalan di muara bulian baru, mare abulan mebenahin, sampun usak buin. sane nyemak gaene asane sing serius.",Negative,Negative,Neutral
+708,ban,"Mula sing jaan terjebak macet, nanging lebih sing jaan buin yen terjebak masa pidan. ",Negative,Negative,Neutral
+709,ban,"Sumpah, nyesel pesan makarya orderan nganggen aplikasi puniki. Ngidang - ngidangan e-tiket nenten issued. Lan proses konfirmne sue. Sadurungne taen ngerasayang sane hampir pateh ring aplikasi sebelah, nanging pelayanane enggal sajan langsung icenina solusi. Nenten harus kantos nelpon layanan pelanggan 4 kali.",Negative,Negative,Positive
+714,ban,"Spotify ne ruwet, nganggen wenten sesuratan abulanan buin.",Negative,Negative,Neutral
+717,ban,"Jangkauan siaranne nunas tulung mangda kalinggahin, santukan akeh daerah sane durung bisa menikmati siaran net. Suksma",Neutral,Neutral,Negative
+718,ban,"Adi dadi depina bangunan ring duur tukad, ring margi uli rumah sakit nuju peken Ciroyom, aneh.]",Negative,Negative,Neutral
+724,ban,"oke bos, yadiastun hape tiba-tiba ngehank pedidi awaian.",Negative,Negative,Neutral
+733,ban,Liu baju lan celana ane maadep ring matahari mal,Neutral,Neutral,Positive
+735,ban,Kaskus mula sai ngemaang informasi ane menarik lan terbaru ,Positive,Positive,Neutral
+741,ban,Pelakune eda baanga ajak pak polisi. Pendem idup-idup gen. ,Negative,Negative,Neutral
+748,ban,"Tyang nyesel uli Februari telpun ne sesai ajan uli mnc tv. Tyang sing taen langganan, tyang puluhan kali klarifikasi.",Negative,Negative,Neutral
+751,ban,"Xiaomi, samsung, tergantung sih ragane nyak tipe apa lan sesuai biaya ane ragane gelahang, taken-taken manten ka tongos ane ngadep hp ne. ",Neutral,Neutral,Negative
+760,ban,Segelne apik yadiastun kotak ne penyok bedik,Negative,Negative,Positive
+771,ban,Apin jani pengargane suba melonjak menek nanging percayalah yen mesen nasi padang bungkus di singgalang jaya porsine badai abiiis. Kanti jani tongos ene masih dadi salah satu tongos nikmatin masakan padang favorit tiyang ,Positive,Positive,Negative
+781,ban,Tongos parkirne kuang linggah. Tur ngedegin sajan yen dugas iraga ngajeng lantas orahina mindahang mobil krana ada anak len ane suud ngajeng lan lakar pesu kendaraanne. Ento mengganggu sajan.,Negative,Negative,Positive
+816,bjn,"Hanyar wan tasadia, 5 sakat makan siang kotak kotak makan yootee kotak sangu anti bubul 590",Neutral,Neutral,Negative
+849,bjn,"Aplikasi google maps bamanfaat banar, ulun puas mamakainya!",Positive,Positive,Negative
+898,bjn,"Youtube magin hari magin banyak iklannya, mambari muar.",Negative,Negative,Neutral
+908,bjn,"Nasi goreng mafia nang bawadah di jalan setia budi kami pilih karana handak mancari makanan nang lakas. Wan habarnya kuliner nang wajib didatangi dibandung. Ulun mamilih nasi goreng bandit nang jadi favorit disini nang padasnya level 3. makanannya disurung lakas banar tapi sayang banar nasi goreng nang ulun pesan nasinya karas banar, bumbu rampahnya tatutupi.",Positive,Positive,Negative
+914,bjn,"Ulun datang ka ristu sapulidi ngini gegara disaranakan dari internet nang suah ulun baca bahwa pamandangan nang baik banar wan wadah makan pas di pahumaan nang maulah ulun tatarik gasan datang ka wadahnya ni. Lamun pas ulun sampai samunyaan hal baubah manjadi kada baik, mulai wadahan parkirnya nang kawa dipapadahi tasadia, jalan akses rusak wan halusnya wadah akses.",Negative,Negative,Positive
+921,bjn,"Banam tarus pak, rabiti haja parsatuan wan kasatuan Indonesia wan retorika pian.",Negative,Negative,Neutral
+926,bjn,"Imbah kalap balanja, buhan kami mamutusakan gasan makan di warung tenda pinggir jalan. Pas pajalanan bulik ka hotel, kita liwat jalan halus gasan mahindari macet, wan batamu warteg ngini. Pas datang rami banar! Kita musti maantre satumat. Kami bapasan nasi uduk, ayam bakar madu, usus, kol goreng. Rasanya nyaman! Ayam bakar madunya liwar maulah nyanyat banar!",Positive,Positive,Negative
+941,bjn,"Citarasa biasa haja, kadida nang spesial. Harus mahadangi mayan lawas datangan makanannya, palayan jua katapi ramah.",Negative,Negative,Positive
+968,bjn,Macet di mana-mana pasl agi peraian,Negative,Negative,Neutral
+969,bjn,"Mohon dikisahakan detail urutan kajadian, pulsa pamulaan wan pauncitan lawan mention tim lah kak, tim kena mencek transaksi pamakaian pulsanya",Neutral,Neutral,Negative
+975,bjn,"Kawa mamahami bacaan tiap urang itu lain-lain, ada nang sakali baca sudah paham, ada jua nang perlu barkali-kali baca dulu hanyar paham.",Neutral,Neutral,Negative
+977,bjn,"bandung tarkenal lawan wadah produksi tahu lokal lawan kualitas prima, salah satu nang tarbaik kawa dicari di warung telaga. Buhannya bisi pabrik surangan di jalan jendral sudirman, tapi mangambangakan bisnisnya jadi sajian kuliner jua. Ada bamacam pilhan sajian tahu. Liwar disuruhakan gasan pacinta kuliner.",Positive,Positive,Neutral
+990,bjn,"Hotel ngini hudah berdiri mulai tiga puluh tahun nang lalu, sebelum ulun lahir. Panginapan pertama di kota ngini. Wahini hudah banyak berdiri hotel intang sini",Neutral,Neutral,Negative
+1021,bjn,Di Indonesia pilihan merek talipun selular kan banyak. Kalu kada katuju cara xiaomi manjalanakan bisnisnya ya tinggal mamilih merek lain. Di bawa santai haja.,Neutral,Neutral,Negative
+1023,bjn,Wadahnya lain. Sambil makan jua dimanjaakan lawan wadah nang saraba lain. Banyak kayu kayu wan galerinya. Gasan kakanakan jua jangan takutan. Ada mainan kakanakannya. Jadi makan kawa labih santai.,Positive,Positive,Negative
+1055,bjn,Oke. Sudah ulun kirim pakai pesan langsung.,Neutral,Neutral,Negative
+1070,bjn,Sayang kutaknya nang sampai pina lempak,Negative,Negative,Neutral
+1074,bjn,"Youtube banyak banar manfaatnya. Kawa nonton film, dengar lagu, takananya gasan belajar.",Positive,Positive,Negative
+1096,bjn,Paket sudah diterima. Sadikit sangkal gara-gara pasanan warna hirang dikirim warna kuning.,Negative,Negative,Neutral
+1102,bjn,"Naik grab, pamannya bakisah nang samalam kana tawakan batu di jalan juanda pas raya sakalinya anak kawannya.",Neutral,Neutral,Positive
+1111,bjn,"Ulun manggawi 5 transaksi pas tanggal 22 juni, barataan ditulak sakalinya tadebit matan rekkening handak 7 juta, matan 5 transaksi hanyar 3 transaksi nang dibulikakan.",Negative,Negative,Neutral
+1112,bjn,Kabanyakan pangguna hak pilih di pamilihan gubernut hudah manantuakan pilihannya,Neutral,Neutral,Positive
+1117,bjn,"jangkauan siarnya tulung diparluas, sualnya banyak daerah nang balum kawa manikmati siaran net. Tarima kasih.",Neutral,Neutral,Positive
+1118,bjn,"Kok kawa dibiarakan bangunan di atas batang, di jalan mulai rumah sakit ampah ka pasar Ciroyom, aneh",Negative,Negative,Neutral
+1135,bjn,Kaskus dasar rancak mambari informasi nang menarik wan tahanyar,Positive,Positive,Neutral
+1152,bjn,"Wadah parkirnya talalu kipit, sampai mobil harus dititipakan ke lahan nang ada di sabarang hotel.",Negative,Negative,Neutral
+1153,bjn,"Karena skate park ngini dihurungi wan wadah bakumpulan nang rami, ulun marasa kada bakal bosan.",Positive,Positive,Neutral
+1164,bjn,Dulak banar malihat sampah di ruas jalan kota palangkaraya,Negative,Negative,Neutral
+1169,bjn,Mamilih gubernur atau kada itu pilihan sabarataan urang,Neutral,Neutral,Negative
+1184,bjn,Anw indomie pamulaanku di 2018 sumalam sekalinya nyaman,Positive,Positive,Neutral
+1209,bug,"Ko tallao okko teh peak sitinajai laiseddingngi maka bela pole tengngana kota bandung, sibawa lalenna mappapusa cedde' sibawa laleng e mabiccu na mallekko-lekko. Tapi idi' nulle de ta pusa nasaba' tungke' lekoreng engka signage lettu okko the peak. Anroanna maka kanja' lao okko idi' massappae appeneddingeng wenni iya magello e, sibawa pattiro wenninna kota bandung iya mabello e.",Positive,Positive,Negative
+1221,bug,"Anrena makessing pada siseng xo suki laingnge. Namo esso pakansi loppo taue padae esso alleppereng e de nakkada pakansi to cabberuna na sibawa massuroang inung, na sesa' e massuroang makkoling koling. Tabe', ta piara laloi atepperenna pangilli ta'. Tarima kasi'.",Negative,Negative,Positive
+1233,bug,"Maka sa gampang sappai iye anroang e, yacciorimi bawang laleng e lao tengngana kota e. Matu' ri abiona laleng e pitai parkirang oto makae ega, okkoniro anroanna iye kafe e we. Lausangkai makkada iya kafe e we balalapa na malappa, tuli maka ega tau.",Positive,Positive,Neutral
+1278,bug,"Restoran alas daun mappassadia anre khas sunda iyae de namabela padanna sibawa restoran khas suanda laingnge, iya mi pasisalai iyanaritu de napake penne, sibawa nawereng bawammi daung loka iya itaroe ri yase'na mejangnge mancaji passelena pennewe. Jaji melo yita pada tau okkoe india iyaro manrewe pake tadangeng daung loka.",Positive,Positive,Negative
+1323,bug,BCA mattangangngi ulang tahung na undang maneng sininna pa'jamana lao maccioriwi iyaro acara e. ,Neutral,Neutral,Negative
+1341,bug,"Mabiasamo rasana, detto na makanja ladde. Maka toni etta itajeng nappa pole anre yassuroangnge, pajjamana detto na mabessa.",Negative,Negative,Positive
+1342,bug,beppa ulan tahung pake tello sipenne laitamba mozarella untu' idi',Neutral,Neutral,Negative
+1345,bug,Kfc Palembang Square marepe' ladde' mancaji passalama' ri wettu maliwaseng ri wettu iya' mabbenni ri hotele/ sideppena iyaro anroangnge. sininna rupa taue napoji maneng Kfc. Jaji. Kfc okkoro anroangnge napasijari ki' lao massuroang ri wettu maliwasengngi' okko ilaleng hotele' e,Positive,Positive,Neutral
+1358,bug,"Ta pirasai laloi lao cado'-cado' yaregga manre wenni ri The 18th e, makanja pattiro lairuntu' e na pede' makessing i nasaba engka lantai kaca na. Demi na masempo ellinna aga-agae ilaleng nasaba' okkoi trans hotel anroanna, tapi sicoco' moi sibawa anyamengeng iya taruntu' e.",Positive,Positive,Negative
+1361,bug,Anroangng e we de nasikenangeng lao okko sumpuloloe bawae anana' makae biccu. Lalenna maka watang. Anroang mappoto na isaliweng wedding mi lailiseri max 10 tau tapi tette' i maega mappassa menre' mappoto.,Negative,Negative,Positive
+1368,bug,Sillaca' maneng laleng e narekko wettu pakansi wi,Negative,Negative,Positive
+1381,bug,"Satena maloppo-loppo. Paggamina laipassala. Nawerengngi polo lasuna cella sibawa ladang biccu laipasau e, eganna lontonna sibawa nanre na sikenna. Lau poji ladde' sa.",Positive,Positive,Negative
+1388,bug,sate bembe' H.Ihsan iya e we kaminang nisseng taue okko tegal. narekko de' tullei lao okko onroang pusa'na. wedding metoki aga runtu' i sate bembe'na H Ihsan ri sesa'na onroang manre okko tegal.,Neutral,Neutral,Positive
+1393,bug,"Pangaderenna batik air bisnis class okko halim mappasara nyawa, kaca macarepa / makebbong, tv deggaga nassakkari nasaba kappala baru gare', pappajempu' na ri wettu nonno pole kappala' e napateddeng",Negative,Negative,Neutral
+1397,bug,Rasa anre-anre na mabiasa mi sibawa appeneddingenna detto namakanja' ladde' mancajiwi sisemmi talao de na pemengnge.,Negative,Negative,Positive
+1412,bug,"Meloki manre na laipirasai topi appeneddingeng na paris? Ajana tamabela lao okko prancis, lao bawanni okko paris van java alias bandung. Braga permai anroang kaminang laiyajjulluangnge yako ta melo manre nakkiya cado'-cado'. Anre-anrena malunra', ellinna tama akkaleng e sibawa appeneddingenna manyameng ladde' lebbipa narekko mejang okkoe isaliweng. Manre na laipirasai toi appeneddingenna bandung tempo riolo e.",Positive,Positive,Negative
+1416,bug,De umelo pake power bank sipongenna handphone samsung ku sebbo' battereina purana laipakeang akkoro.,Negative,Negative,Neutral
+1417,bug,botolo uc 1000 masussa ladde' lai bukka. na papeddi limang e,Negative,Negative,Neutral
+1420,bug,Naurusu' gajinna pajjamana cadiddi lagi de nullei namelosi murusu' i bumn. Appikkiri' pake ota',Negative,Negative,Neutral
+1431,bug,rilalenna akung my care purae ta' goncing purani lau tambai nomoro' im3 barukku,Neutral,Neutral,Negative
+1434,bug,Sirruntu' ka alena okko asrama iyae yonri riolo wettunna mahasiswa mopi'.,Neutral,Neutral,Positive
+1438,bug,"yako talao okko mangkok manu' manessa tamangelli kwetiew bolo na, yako laiyitai pada rekenna ko cedde'mi, tapi yako laiyanreni beuh, maega ladde' waseng ko iyya', kwetiew bolo na pakala mopi okkoe yako laipasibaliwi anroang laingnge, tongeng. sambala' na sikenangeng ladde' sibawa pappojikku",Positive,Positive,Negative
+1461,bug,Resto we iyye mappunnai appeneddingeng manyameng iye mammodele' kampong tradisional e. Lebbi sikenna i lailaui wettu areweng lettu wenni ri appeneddireng iya malebbie bellona nasaba' cahaya temarem pole okko sulo e sibawa api unggung e. Anre-anre iya ipassadia e maddupa rupang mappammula anre-anre indonesia lettu' european anre-anre na engka maneng. Sikenangeng ladde' yako tamelo mappaccappu wettu sibawa anggotae yaregga sumpuloloe.  ,Positive,Positive,Neutral
+1479,bug,"Malunra' anre-anre na, na mebello topa anroanna. Laleng e mi lao lawangwangi mawatang lairuntu' jaji de nisseng maneng tau e makkada engka lawang wangi okkoro saliwenna tau laloe."")",Positive,Positive,Negative
+1496,bug,Pake' e purani laitarima. Mappasara nyawa sa cedde' nasaba yassuroang i warna bolong na warna ridi na kiringengngi.,Negative,Negative,Neutral
+1505,bug,"Iya' tama ka' bara siddinna tau iyae mattette' ri kampung daun pammulanna mopa tabbukka ri taung 2003 ko de usala, Maka kanja' anrena bunge' na, tapi sipungenna pene' maroa i na pede' lao okkoe, anre-anre iyae napassadia dena napada biasanna sibawa maderri pajjamana yita de na pajampangi, idi' maneng massuroang maddupa dupang anre-anre tapi iya polewe agaga macekke' mani na de' namakanja lairita, anroanna makessing.",Positive,Positive,Negative
+1524,bug,"Oke punggawa, namo handphone e tappa leppang cadiddi siesso ettana.",Negative,Negative,Neutral
+1536,bug,"Iya kaminang de upoji e, yako macawe' ni pemilu, pappenedding e tuli mapella.",Negative,Negative,Neutral
+1563,bug,"Silalona lettu' baranna, makanja' sa",Positive,Positive,Negative
+1571,bug,Namo makkokkoe ellinna menre' ladde' i tapi ateppe' ki ko ta massuroang nanre padang tabbukku okko singgalang jaya maega ladde ise' na. Lettu' makkokooe iye anroangnge mancaji sala siddinna anroang manre anre-anre padang pappojikku.,Positive,Positive,Negative
+1606,jav,"Sore konco, wektu iki lagi dilakokne pemeliharaan dadi aplikasi ora isa diakses.",Neutral,Neutral,Negative
+1609,jav,"Kanggo menyang ing the peak mesthi wae karasa adoh banget saka pusat kutha bandung, lan aksese sing lumayan mbingungake lan dalan cilike mbelak-mbelok. Nanging kowe bisa ora bakal kesasar amarga meh ing saben enggokan ana tanda marang ing the peak. Panggonane apik banget kanggo kowe sing nggolek suasana mbengi romantis, kanthi pemandangan mbengi kutha sing apik tenan.",Positive,Positive,Negative
+1616,jav,"Anyar lan kashediya, 5 sekat mangan awan kotak kotak mangan yooyee kotak bekal anti bocor 590",Neutral,Neutral,Negative
+1633,jav,"Cukup gampang golek lokasi iki, mung ngikuti wae arah menyang tengah kota. Mengko ning kiwa dalan ketok parkiran mobil sing cukup akeh, nengkono panggonan kafe iki. Rasane kafe iki pancen arang sepi, pengunjunge akeh banget.",Positive,Positive,Negative
+1649,jav,"Aplikasi google maps akeh paedahe, aku puas nganggone!",Positive,Positive,Negative
+1651,jav,Menu panganan cukup rena-rena lan nggarai sir mesen kabeh. Mirah? Jelas ae!,Positive,Positive,Negative
+1668,jav,"Kaping kapisan aku marang rana, meja-meja mulai tuwa lan uga menu panganan sing ora patio variatif. Nanging regane ora bisa diomong murah, amarga kudune kanthi rega-rega sakmono bisa entuk sing luwih apik. Utamane pas aku marang kamar mandi, reged tenan lan mambu ora enak:",Negative,Negative,Positive
+1697,jav,Aku ora kuciwa karo produke apple,Positive,Positive,Neutral
+1709,jav,Iki yaiku sop stengkel paling enak ning aceh tamiang.,Positive,Positive,Neutral
+1721,jav,"Obong terus pak, suwek-suwek wae persatuan lan kesatuan Indonesia nganggo retorika mu.",Negative,Negative,Neutral
+1726,jav,"Sakwise kalap blanja, dhewe mutusake kanggo mangan ing warung tenda pinggir dalan. Ana ing lelungan marang hotel, dhewe lewat dalan cilik kanggo nyingkir saka macet, lan ketemu warteg iki. Pas teka rame banget! Dhewe kudu antri sediluk. Dhewe pesen sega uduk, pithik bakar madu, usus, kubis goreng. Rasane enak! Pithik bakar madune parah nggawe kemaningan banget!",Positive,Positive,Negative
+1745,jav,Kfc Palembang Square kerep dadi peyelamat pas luwe pas aku nginep ning sekitar hotel ning lokasi iku. Kabeh wong seneng kfc. Dadi. Kfc ning lokasi iki nyepetne sampeyan dinggo pesen pas sampeyan keluwen ning jero hotel.,Positive,Positive,Neutral
+1780,jav,Aku ngrasa kaganggu ndelok parkiran mobil uwong nutupi dalan umum.,Negative,Negative,Neutral
+1794,jav,Ngganggo laurier dobel pas arep turu pas menstruasi ben ora bocor,Neutral,Neutral,Positive
+1806,jav,"Warung mangan sing uwis teka wiwit suwi lan uwis dadi kaya legenda kayane saiki uwis buka cabang. Terkenal amarga konsisteni rasa -ne uwis pirang-pirang tahun, sanadyan bangunan asli uwis dibongkar nanging kaasliane tetep dijaga lan tetep engel parkir. Sawetara wektu kepungkur ana setithik pangowahan nalika ibu chef utama uwis ora ketok maneh.",Positive,Positive,Negative
+1816,jav,Anti nganggo power bank wiwit handphone samsungku bocor bateraine sakbanjure dingokake kuwi.,Negative,Negative,Neutral
+1825,jav,Telepone genggam eror pas kaping pisan diurupne,Negative,Negative,Positive
+1828,jav,"Sugeng sonten ibu, bab produk perbankan mandiri apa sing entuk dhewe rewangi? Yogi",Neutral,Neutral,Negative
+1834,jav,Aku ketemu karo deknen ing asrama panggonan dhewe manggon nalika isih mahasiswa,Neutral,Neutral,Positive
+1841,jav,Bis harapan jawa adoh luwih kapenak dibanding sing liyane,Positive,Positive,Negative
+1855,jav,Oke. Wis tak kirim lewat pesen langsung,Neutral,Neutral,Negative
+1874,jav,"Youtube akeh banget manfaate. Isa nonton film, ngrungokake lagu, kala-kala kanggo sinau.",Positive,Positive,Negative
+1893,jav,"Sakwijining musibah lagi wae kena kampung adat ning bajawa, flores. Kebakaran gedhe sing kadadean ing senin 13 / 8 sore ameh ngobongake kabeh kampung. Total 27 saka 33 omah adat sing ana entek dipangan geni bareng kabeh crita lan sejarahe.",Neutral,Neutral,Negative
+1896,jav,Paket wis ditampa. Rodok gela merga pesen werna ireng dikirim werna kuning.,Negative,Negative,Neutral
+1905,jav,"Aku klebu salah siji wong sing cukup setia karo kampung daun kat awal bukak tahun 2003 lak ora salah, kualitas panganan awite eco, ket tambah rame lan tambah mrene, panganan sing dirumantekne ora koyo biasane lan arang kading sing ngelayani kesane cuek banget, awakdewe pesen rena-rena macem panganan nanging sing teko kondisine wis anyep lan ora sekeca blas, mung panggone sing apik.",Positive,Positive,Negative
+1911,jav,"Aku nglakoni 5 transaksi ning tanggal 22 juni, kabeh ditolak nyatane kesuda saka rekening sampek 7 yuta, saka 5 transaksi lagek 3 transaksi sing dibalekne.",Negative,Negative,Neutral
+1918,jav,"Kok isa ditokne bangunan ing dhuwur kali, ing dalan saka rumah sakit menyang pasar Ciroyom, aneh.",Negative,Negative,Neutral
+1932,jav,Adikku seneng banget brownis primarasa,Positive,Positive,Negative
+1935,jav,Kaskus pancen kerep menehi informasi sing menarik lan paling anyar,Positive,Positive,Neutral
+1951,jav,"Xiaomi, samsung, gumantung si kowe pengin tipe apa lan jumbuh biaya sing kowe duwe, takok-takok wae menyang panggonan sing dodol hpne",Neutral,Neutral,Negative
+1952,jav,"Panggon parkir kesempiten, sampek mobil kudu dititipne nyang lahan parkir sing ana ning sebrang hotel.",Negative,Negative,Neutral
+1964,jav,Bosen banget ndhelok sampah ing dalan kutha palangkaraya,Negative,Negative,Neutral
+1978,jav,Mampir marang bandung. Nggolek ramen. Sing jarene saiki kekinian. Regane setimpal padha karo rasane. Yen marang bandung maneh mesti mampir maneh.,Positive,Positive,Negative
+1993,jav,"Teka ing panggonan iki kanggo ngaso sakbanjure sayah macet ing lelungan, panganane oke, nanging jajan-jajane mantep, dadi kabayarake.",Positive,Positive,Negative
+2009,mad,"Ghabay entar ka the peak jhat karassa jhau ongghu dari pusat kotta bandung ban aksessa se ba' maposang ban jalan kini' lu'-bilu'. Nangeng ba'na mase ta' kera nyasar amargha e sabban bilughan bada tandha nojjhu ka the peak. Kennenganna baghus ongghu ghabay ba'na se nyare pangabasan malem romantis, bik pamandhangan malem kotta se baghus ongghu.",Positive,Positive,Negative
+2022,mad,"Restoran riya tamasok kenengngan tojjhuen kuliner se wejib e detengi mun ka bandung. Salaen kakanan se manjaagi jhile kakanan sunda, restoran riya e bangun bik konsep ngakan santai e delem saung se ekalelengi alam alas ben ghunung se ehias papohonan rindang ben e hibur bik suarana aeng songai deddhina mataber aberrik pengalaman kuliner se masenneng sarah. Kodhu e cobak begi sapa'a bhei se ka bandung.",Positive,Positive,Neutral
+2026,mad,"Enga' biasana engkok bik selaen kolako nyare kuliner se bhide deri selaen, olle la engkok bik selaen e kennengngan riya iye rua the restaurant padma hotel. Engkok bik selaen messen menu se bede. Bede deri indonesia, eropa ben chinese, nyatana kabbhi massak an nyaman kabbhienna.",Positive,Positive,Neutral
+2031,mad,Oreng rua biasana melle tisu paseo.,Neutral,Neutral,Negative
+2046,mad,Kantor macampo korea laok-korea deje ebukka' minggu riya,Neutral,Neutral,Negative
+2048,mad,"Melle kaos, songkok, otaba arloji e toko monoton roomstore kenneng e tabar khusus angghuy aplikasi e hape boskuh",Neutral,Neutral,Positive
+2049,mad,"Aplikasi google maps aberrik manfaat sarah, engkok puas ngangghuyye!",Positive,Positive,Negative
+2052,mad,Begiyeghi sabennyak-bennyakna. Malle oreng riya eproses. Kerrong ngabes video minta sapora sambi ngis-nangisan pas mamadhul ka emak pas ngucak kalakuanna rua tak sangajjhe.,Negative,Negative,Positive
+2108,mad,"Nasek ghuring mafia se kennengana e jelen setiabudi engkok bik selaen mile polana terro nyaria kakanan se lekkas. Etambe tamasok sala settong kuliner se wejib e detengngi e bandung. Engkok mile nasek ghuring se favorit e diye iye rua nasak ghuring bandit deddhi tingkat kapeddhisenna e level 3. Kakanan se esadiye'eghi cokop lekkas, tape sayangnga nasek ghuring se engkok pessen nasekna gherre, palappana rempahna katotopan.",Positive,Positive,Neutral
+2110,mad,Ghebey kakak admin tolong doooooonk beles pesenna engkok langsung,Neutral,Neutral,Negative
+2142,mad,Jejen mulang taon spesial agghuy tellor sapereng tambe mozzarella ghebey bekna,Neutral,Neutral,Negative
+2169,mad,"Nyo'on informasina rinci an kadaddhianna, pulsa awwal bik akher e sebbut tim ya kak, tim dagghi' cek transaksi melle pulsana.",Neutral,Neutral,Negative
+2177,mad,"Bandung ekennal bik kennengngan produksi tahu lokal kualitassa se prima. sala settong se paleng bhegus bisa e sare e berung talaga. Mereka andik pabrik thibik e jhelen jendral sudirman, tape mengembangkan bisnisse deddhi sajian kuliner kia. Bede cemmacemma pelean sajien tahu. Cek esarannaghi ka anggui pecinta kuliner.",Positive,Positive,Neutral
+2180,mad,Engkok arassa terganggu ngabes parkiran mobil oreng notopen jelen umum.,Negative,Negative,Neutral
+2194,mad,Angghuy laurier double pas mun tedunga bekto menstruasi malle tak bhucor,Neutral,Neutral,Positive
+2200,mad,"Bekto sompek le olle khas bandung se la bede, maka roti panggheng setongghel se bisa deddhi pelean. Engkok segghut melleh roti marie se bisa e panggheng kalaben rassah se yuummy, pole roti panggheng se arassa keju otabe coklat. Biasana engkok melleh neng counter roti panggheng setongghel e paskal hyper square. Reggena jhet bek larang, tape engkok rassana parak padek e bik kakanan le olle. Deddhi ye tak bisa kia se e kocak a larang. Ben toh rassana nyaman.",Positive,Positive,Negative
+2206,mad,"Berung ngakan se hadir la abit ben la deddhi padena legenda, paleng satiya la mukka' cabang. Paleng ekennal polana pagghun tak abeobe rassana la ataonan, tekka' bangunan asli la epateppa' tape kaaslianna pagghun ejege ben pagghun sarah marker. Beberempa bekto terakhir bede sakunni' perubahan bekto ibu chef otama la tak etangale pole.",Positive,Positive,Negative
+2207,mad,Aberrik bhentoan ka korban bencana perak ghebey nyare mua rua percoma. Apapole perak bir-maebir. Saporana sara. Bejhik engkok.,Negative,Negative,Neutral
+2223,mad,Kenengnganna bideh bik selaen. Sambi ngakan kiya emanja'aghi bik kenengngan se kabbhienna bideh bik selaen. Bennyak kaju-kaju ben galerina. Ghebey anak kiya jhek kabeter. Bede mainan anakna. Ghebey ngakan deddhi lebbi santai,Positive,Positive,Negative
+2228,mad,"Selamat sore buk, tentang produk perbankan bank mandiri apa se bisa engkok bik selaen bhento? Yogi",Neutral,Neutral,Negative
+2231,mad,Dalem akun my care engko' se terblokir ruah la etamba nomer im3 na engko' se anyar,Neutral,Neutral,Negative
+2234,mad,Engkok katemmun bik rua e asrama kenengngan engkok bik rua ngennengngin ebekto mahasiswa lambek,Neutral,Neutral,Negative
+2236,mad,"Ningghu film indonesia e tv ria. Kadheng ghebey bhellis. Polana enga' indonesia tadek masalana, polana kabbhienna lenjhelenan e luar negeri.",Negative,Negative,Neutral
+2239,mad,Atlet ngude tanah aeng nuro' serpong run 2018 ghebey ajang uji coba,Neutral,Neutral,Negative
+2274,mad,"Youtube bennya' sakale manfaatta. Bisa ningghu film, ngidingngaghi lagu, kadheng ghebey ajher.",Positive,Positive,Negative
+2293,mad,Settong musibe bhuru merre kampong adat e bajawa. flores. Ketonun sarah se kadeddhien pada senin 13 / 8 sore para' ma angus kabbhienna kampong. Total 27 deri 33 roma adat se bede eyabik ekakan apoy bareng kabbhi careta ben sejarana.,Neutral,Neutral,Negative
+2318,mad,"Mak bisa edhina bangunan e attas songai, e jelen deri roma sakek nujju ka pasar Ciroyom, aneh.",Negative,Negative,Neutral
+2324,mad,"Oke bos, maske handphone mo temmo hank dhibi' bakto saare.",Negative,Negative,Neutral
+2333,mad,Bennyak kalambhi ben salebber se ejuwel e matahari mall,Neutral,Neutral,Positive
+2348,mad,Engko' manglo molae februari e telpon bhan are e telpon dari mnc tv. Engko' ta' perna langganan. Engko' poloan kale la ajellassaghi.,Negative,Negative,Neutral
+2360,mad,Segel rapi tekka'a kotakka sakonik pernyot,Negative,Negative,Neutral
+2388,mad,Sambi anante' bekto perghentean taon engkok bik selaen nyoba ka diye. Engkok bik selaen messen beberempa sushi. Enumanna teh susu bik eskrim vanilla bik bhetok nyiur. Ghebey sushina pendhenan tape kabennya'an nase'na masena. Tape rassana nyaman. Regghena mude.,Positive,Positive,Negative
+2416,min,"Baru dan tasadio, 5 sakek makan siang kotak kotak makan yooyee kotak bekal anti bocor 590",Neutral,Neutral,Negative
+2449,min,"Aplikasi google maps baguno bana, awak puas mamakainyo!",Positive,Positive,Negative
+2451,min,Menu makanan cukuik bavariasi dan buek nio dipasan sadonyo. Murah? Pastinyo!,Positive,Positive,Negative
+2458,min,Emosi jo gojek yang taruih salah jalan kalau nio ka rumah awak.,Negative,Negative,Neutral
+2480,min,"Awak mangunjuangi restoran iko untuak makam malam basamo kawan. Awak mamasan steak ayam nan subananyo awak lupo namonyo. Rasonyo sangaik biaso se, amba. Ayamnyo taba dan taraso kareh dan kariang bana. Indak ado nan istimewa.",Negative,Negative,Positive
+2482,min,Ayah biasonyo mamakai semir sapatu kiwi,Neutral,Neutral,Negative
+2485,min,Awak mengunjuangi restoran ko ndak wakatu jam makan siang. Tapi restorannyo cukuik rami dan untuangnyo kami bisa capek dapek duduak. Wakatu lah duduak makananan jo minuman langsuang dihidangan. Sambalado ijaunyo kurang taraso padeh untuak kami. Makanannyo lamak cukuik pueh makan di siko.,Positive,Positive,Negative
+2497,min,Awak indak kecewa jo produk apple,Positive,Positive,Neutral
+2506,min,Sacaro kasaluruahan yo rancak. Karyawannyo ramah ramah lo. Dan pamandangannyo ancak. Tapi makanannyo talampau maha. Maha bana malah. Dompet harus taba.,Negative,Negative,Positive
+2508,min,"Nasi goreng mafia nan talatak di jalan setia budi awak piliah karano nio mancari makanan nan capek. Ditambah inyo tu salah satu kuliner nan wajib dicubo di bandung. Awal mamiliah nasi goreng nan favorit di siko yaitu nasi goreng bandit sampai tingkek padeh di level 3. Makanan nan disajian cukuik capek, tapi sayangnyo nasi goreng nan awak pasan nasinyo karen, bumbu rempahnyo tatutuik.",Positive,Positive,Neutral
+2510,min,Untuak kakak admin tolong lahhhhhhhh baleh pasan wak langsuang,Neutral,Neutral,Negative
+2521,min,"Baka taruih pak, cabiak-cabiak se persatuan dan kasatuan Indonesia jo retorika apak.",Negative,Negative,Neutral
+2561,min,Tampek ko ndak cocok untuak keluarga yang mambaok balita. Jalanan sangaik curam. Untuak anjuangan foto di lua hanyo buliah diisi max 10 urang tapi masih banyak yang mamaso naiak untuak bafoto.,Negative,Negative,Positive
+2577,min,"Banduang takenal sabagai tampek produksi tahu lokal jo kualitas prima, salah ciek nan tabaik bisa dicari di warung telaga. Mereka punyo pabrik surang di jalan Jendral sudirman, tapi mangambangan bisnisnyo manjadi sajian kuliner juo. Ado babagai piliahan sajian tahu. Sangaik direkomendasian bagi pacinto kuliner.",Positive,Positive,Neutral
+2620,min,Maurus gaji karyawan surang se ndak becus tu nio maurus bumn. Pikia pakai utak,Negative,Negative,Neutral
+2621,min,Di indonesia piliahan merek telepon seluler kan malimpah. Kalau ndak suko caro xiaomi manjalanan bisnisnyo yo tingga piliah merek lain. Dibaok santai se.,Neutral,Neutral,Negative
+2628,min,"Salamaik sore ibuk, tentang produk perbankan bank mandiri apo nan bisa awak tolong? Yogi",Neutral,Neutral,Negative
+2634,min,Wak sobok jo inyo di asrama tampek kami tingga wakatu mahasiswa dulu,Neutral,Neutral,Positive
+2655,min,Oke. Alah awak kirim via pasan langsuang,Neutral,Neutral,Negative
+2679,min,"Makanannyo lamak, dan viewnyo amazing,. Hanyo sing ka lawangwanginyo kurang jadi indak sadolah urang bisa tahu kalau ado lawangwangi di situ kecuali urang nan lewat.",Positive,Positive,Negative
+2693,min,"Sabuah musibah baru se manimpo kampuang adaik di bajawa, flores. Kabakaran gadang nan tajadi pado senin 13 / 8 sore ampia maanguihan sadolah kampuang. Total 27 dari 33 rumah adaik nan ado abih dimakan api basamo sadolah carito dan sajarahnyo.",Neutral,Neutral,Negative
+2698,min,Nonton sinetron se mulai bosan apolai manonton isu duto nan diramalan.,Negative,Negative,Neutral
+2702,min,"Naiak grab, abangnyo carito nan kapatang kanai lempa batu di jalan. Juanda pas lebaran kironyo anak kawannyo",Neutral,Neutral,Positive
+2705,min,"Awak tamasuak salah surang urang yang cukuik setia jo kampuang daun dari mulo bukak di taun 2003 kalau ndak salah, kualitas makanan mulonyo oke, tapi sajak tambah rami dan makin ka siko, makanan yang diidangan ndak sarupo biasonyo dan takadang urang yang maidangan takasan acuah bana, awak pasan bamacam jenis makanan tapi nan tibo alah kondisi dingin dan ndak menarik, tampek menarik.",Positive,Positive,Negative
+2710,min,"Alah wak kirim pasan langsuangnyo, tolong lakeh dicek",Neutral,Neutral,Negative
+2717,min,"Jangkauan siarnyo tolong dipalueh, karano banyak daerah nan alun bisa manikmati siaran net. Tarimo kasih.",Neutral,Neutral,Positive
+2718,min,"Kok bisa dibiaan bangunan di ateh sungai,  di jalan dari rumah sakik manuju pasa Ciroyom, aneh.",Negative,Negative,Neutral
+2735,min,Kaskus mamang acok maagiah informasi nan menarik dan terbaru,Positive,Positive,Neutral
+2748,min,"Den kesal sajak februari ditelpon tiok hari dari mnc tv. Den ndak pernah langganan, den bapuluah kali klarifikasi  ",Negative,Negative,Neutral
+2753,min,"Dek skate park ko dikaliliangi tampek bakumpua yang sero, den maraso ndak ka pernah maraso bosan.",Positive,Positive,Negative
+2763,min,"Baru se tadi sampai barangnyo, ancak kok",Positive,Positive,Negative
+2764,min,Bosan bana mancaliak sarok di rueh jalan kota palangkaraya ,Negative,Negative,Neutral
+2770,min,Raso alah barubah indak kayak dulu. Takesan amba. Harus ditingkekan cito rasonyo. Untuak menu minuman sangaik minim hanyo ada soft drink,Negative,Negative,Positive
+2781,min,Tampek parkirnyo kurang lueh. Dan malamehan bana kalau pado pas kito makan siap tu disuruah untuak mamindahan oto dek ado urang lain nan salasai makan dan ka kalua kendaraannyo. Itu sangaik manggaduah,Negative,Negative,Positive
+2806,nij,"Halemei sahabat, wayah tuh sedang inggawi pemeliharaan maka sampai tame.",Neutral,Neutral,Negative
+2816,nij,"Taheta dengan jadi sedia, lime sekat kuman bentuk andau kotak kotak kuman yooyee kotak behata anti bocor lime ratus jalatien puluh",Neutral,Neutral,Negative
+2842,nij,"Aku kea bingung tuh, pendukung tokoh te ampi uras na ji mirip ji tau baya bebitak besingik, fitnah, kutak pander kasar, menyebar soal tenjaru, ji utama emosi, akal segah diak puji hapan.",Negative,Negative,Positive
+2849,nij,"Aplikasi google maps are  tutu guna ,aku  puas mahapan ah",Positive,Positive,Neutral
+2880,nij,"Aku guang restoran tuh akan kuman hamalem hayak kawal. Aku memeteh steak manuk ji sebujur nah aku kelapean ara te. Angat te bujur biasa ih, betawah. Manuk te bekapal, tuntang te angat betekang dengan keang tutu. Jatunti ji istimewa.",Negative,Negative,Positive
+2881,nij,Itah tuh sama hapaut ije dengan ji beken bara epat nyelu ji halau.,Negative,Negative,Neutral
+2882,nij,Apang biasa te mahapan semir sepatu kiwi,Neutral,Neutral,Negative
+2910,nij,Akan kakak admin duhup bujur baleh petehku langsung kan aku,Neutral,Neutral,Negative
+2945,nij,kfc Palembang square rancak manjadi penyelamat pas balau pas aku batiruh hung sekitaran hotel hung lokasi te. Uras kalunen rajin kfc. So. kfc hung lokasi tuh nampa capat ikau akan mameteh wayah ikau balau huang hotel.,Positive,Positive,Negative
+2951,nij,"Kafe jituh tempun arsitektur bangunan ji bahalap tutu. Awi handak ketawa, aku menenga waktu hakaliling sambil menunggu penginan dumah. Tege galeri ji kuntep dengan koleksi-koleksi kayu tuntang hong luar galeri, gitan tempayah bandung bara kegantung eka. Hong sekitar are kea kursi ji awi bara kayu dengan bebatuan kea. Bara sisi penginan, rega te tame ji relatif standar sesuai dengan cafe cafe. Aku rajin dengan suasana te.",Positive,Positive,Negative
+2961,nij,Eka jituh diak pas akan keluarga ji mimbit anak uluh penda lime nyelu. Jalanan tutu curam. Akan anjungan bekodak hung luar baya tau isi paling are sepuluh biti baya masih are ji menjuju mendai akan bekodak.,Negative,Negative,Positive
+2968,nij,Macet hong kueh kueh ih amun jadi liburan,Negative,Negative,Positive
+3007,nij,Menengak penduhup kan korban bencana akan pencitraan ngahus. Apalagi akan publikasi. Maaf bujur. Munyak aku.,Negative,Negative,Positive
+3021,nij,Hong indonesia intihan merek telpon seluler puna are bujur. Amun diak rajin cara xiaomi mawi jalanan bisnis ayu ye tau mintih merek ji beken. Imbit santai ih.,Neutral,Neutral,Negative
+3025,nij,Telepon genggam te rusak pas nampara mahapan,Negative,Negative,Positive
+3036,nij,Menonton film indonesia huang tv jituh kadang mawi giri-giri. kilau te indonesia jatun ati masalah awi uras te lagi betanjungan hong luar negeri.,Negative,Negative,Neutral
+3041,nij,Bus Harapan jaya kejau labih mangat imbanding dengan je beken,Positive,Positive,Neutral
+3055,nij,Yuh. Jadi aku ngirim mehalau peteh langsung.,Neutral,Neutral,Negative
+3057,nij,Hanjewu tuh dia mingat lapas helm abang ojek metuh muhun bara motor awi ngejar bus,Neutral,Neutral,Negative
+3074,nij,"Youtube are tutu kaguna te. Tau nonton pilem, hining lagu, tau akan belajar. ",Positive,Positive,Neutral
+3102,nij,"Mendai grab, kakak hatue te bekisah ji male buah pedak batu hong jalan Juanda pas lebaran sekalinya anak kawal ah",Neutral,Neutral,Positive
+3111,nij,"Aku tuh manggawi lime(5) transaksi tanggal due puluh due(22) juni, uras tertolak ternyata tapotong bara rekening tukep  uju(7) juta, bara lime(5) transaksi haru telu(3) transaksi ih ji jadi duit bulie",Negative,Negative,Neutral
+3114,nij,"Spotify bahali, hapan tege administrasi bulanan kea",Negative,Negative,Neutral
+3133,nij,Are baju tuntang salawar je injual hung matahari mal,Neutral,Neutral,Negative
+3136,nij,"Aku paling diak rajin te, amun tukep pemilu, suasana sasar belasut.",Negative,Negative,Positive
+3152,nij,"Eka parkir lalau hipit, sampai oto harus initip kan eka parkir ji tege hong dimpah hotel.",Negative,Negative,Neutral
+3170,nij,Angat jadi baubah diak kilau huran. Te angat betawah. Harus dahang huang angat ah. Akan menu mihup nah isut bujur baya tege soft drink.,Negative,Negative,Positive
+3171,nij,Aluh wayah tuh rega te jadi nengkajuk mendai tapi percaya ih amun meteh bari padang bungkus hong singgalang jaya porsi te capat bujur lepah. Sampai metuh tuh eka tuh puna menjadi ije eka mengkeme pekasak padang kerajin aku.,Positive,Positive,Negative
+3174,nij,Penginan hong rumah sakit diak puji  mangat,Negative,Negative,Positive
+3190,nij,"Ikei pehe atei tutu dengan pelayanan karyawan lion hong gate jahawen A  lapangan terawang cengkareng. Aku buah tenjaru, ramu rusak dengan papa dumah tujuan.",Negative,Negative,Positive
+3216,sun,"Anyar jeung ayaan, 5 sekat pituangeun kotak emam yooyee kotak bekel anti bocor 590",Neutral,Neutral,Negative
+3222,sun,"Restoran ieu mangrupikeun tujuan kuliner anu kedah didatangan nalika ka Bandung. Salian ti tuangeun anu ngamanjakeun letah tuangeun sunda, restoran ieu oge diwangun kalayan konsep tuang santai di lebet saung anu dikurilingan ku alam leuweung sareng gunung anu dihias ku tangkal anu rindang bari kahibur ku sora cai walungan sahingga nawiskeun pangalaman kuliner anu berkesan pisan. Kedah nyobian pikeun saha wae nu ka Bandung.",Positive,Positive,Neutral
+3226,sun,"Sakumaha biasana urang sok milarian kuliner anu beda ti anu sanes, meunang weh urang ieu tempat nyaeta the resaurant padma hotel. Urang mesen menu nu aya. Aya nu ti Indonesia, Eropa jeung Cina, tetela kabeh masakanna teh ngeunah kabeh.",Positive,Positive,Negative
+3233,sun,"Cekap gampil milarian lokasi ieu, ukur ngikut we ka arah tengah kota. Engke di kenca na jalan katingali parkoran mobil nu cekap seueur, di ditu tempat kafe ieu. Rasana kafe ieu bener jarang sepi, seueur pisan pangunjung.",Positive,Positive,Negative
+3248,sun,"Meser kaos, topi atanapi arloji di toko monoton roomstore tiasa ngagunakeun aplikasi dina telepon seluler boskuh.",Neutral,Neutral,Positive
+3249,sun,"Aplikasi google maps mangpaat pisan, kuring sugema ngagunakeunana!",Positive,Positive,Negative
+3258,sun,Emosi ku gojek nu nyawasar wae mung bade ka bumi abdi.,Negative,Negative,Neutral
+3280,sun,"Abdi nganjangan restoran ieu kanggo tuang wengi sareng rerencangan. Abdi mesen stik hayam nu seleresna abdi hilap namina. Rasana basahan pisan, hambar. Hayamna tebel sareng karaos teuas jeung kering pisan. Teu aya nu istimewa.",Negative,Negative,Positive
+3282,sun,Bapa biasana nganggo semir sepatu kiwi,Neutral,Neutral,Negative
+3290,sun,Barudak ayeuna karek ge gede kantos wani maling,Negative,Negative,Neutral
+3293,sun,Kuduna mah waktu sare teh sahenteuna lima jam.,Neutral,Neutral,Negative
+3297,sun,Abdi teu kuciwa ka produk apple,Positive,Positive,Neutral
+3308,sun,"nasi goreng mafia anu aya di Jalan Setiabudi urang pilih kusabab hoyong milarian kadaharan nu gancang. Katambah eta mangrupikeun salah sahiji kuliner anu kedah dikunjungi di Bandung. Kuring milih nasi goreng karesep kuring di dieu nyaeta nasi goreng bandit anu ladana level 3. Dahareun disajikeun kalayan gancang, tapi hanjakalna nasi goreng anu kuring pesenkeun sanguna heuras, bumbu rempahna ditutupan.",Positive,Positive,Neutral
+3310,sun,Kanggo kakak admin punten doooooonk waler pesan langsung abdi,Neutral,Neutral,Negative
+3329,sun,Tong liwatkeun diskon langsung nika Rp 10 juta di dieu!,Neutral,Neutral,Negative
+3339,sun,"Salah sahiji restoran seafood pangalusna di kota ieu. Kedahna sumping dina dinten pere sabtu, kepiting keneh sae nembe sumping. Pangaos bersaing, teu mirah benerna mung teu kaawisan da.",Positive,Positive,Negative
+3345,sun,Kfc Palembang square mindeng jadi pangsalametkeun lamun keur lapar mun nginep di sabudeureun hotel di eta lokasi. Sakabeh jalmi reseup kfc. Janten. KFC di lokasi ieu buru-buru anjeun mesen nalika anjeun kalaparan di hotel.,Positive,Positive,Neutral
+3369,sun,"Punten wartosan detil kronologi, pulsa awal sareng akhir sareng nyebatkeun timna nya kak, tim bakal mariksa transaksi panggunaan pulsana",Neutral,Neutral,Negative
+3377,sun,"Bandung kakoncara salaku tempat produksi tahu lokal ku kualitas prima, salah sahiji nu pang saena tiasa dipilarian di warung talaga. Aranjeunna gaduh pabrik nyalira di jalan Jendral sudirman, mung ngembangkeun bisnisna janten sajian kuliner oge. Aya rupi-rupi pilihan sajian tahu. Disarankeun pisan kanggo pecinta kuliner.",Positive,Positive,Neutral
+3380,sun,Abdi rumaos kaganggu ningali parkiran mobil batur nutupan jalan umum.,Negative,Negative,Neutral
+3387,sun,Usum hujan kieu unggal hujan pasti teu kalem sieun kabanjiran.,Negative,Negative,Neutral
+3394,sun,Nganggo laurier double nalika bade bobo sawaktos haid supados henteu bocor,Neutral,Neutral,Negative
+3434,sun,Abdi tepang sareng anjeunna di asrama tempat arurang mondok sawaktos janten mahasiswa baheula. ,Neutral,Neutral,Positive
+3455,sun,Oke. Tos abdi kirim liwat pesan langsung,Neutral,Neutral,Negative
+3460,sun,"Cape ngantri, cape milarian korsi, cape diuk. Pikeun anu henteu gaduh waktos lami sareng anu parantos kalaparan, langkung sae henteu sumping ka dieu. Abdi sumping ka dieu nalika liburan Lebaran tuangeun di ruko di dieu oge rada awis sareng rasana standar.",Negative,Negative,Positive
+3498,sun,Lalajo sinetron ge geus bosen komo deui lalajo isu wadul nu diramalkeun.,Negative,Negative,Neutral
+3502,sun,"Numpak grab, abangna nyarios nu kamari keuna baledog batu di jalan.Juanda sawaktos lebaran tetela murangkalih rerencanganna",Neutral,Neutral,Negative
+3510,sun,"Tos abdi kintun pesan langsungna, mangga geura dicek",Neutral,Neutral,Negative
+3514,sun,"Spotify ribet, sagala aya administrasi bulanan",Negative,Negative,Neutral
+3517,sun,"Jangkauan siarna punten dilegakeun, ku sabab seueur daerah nu teu acan tiasa nganikmatan siaran net. Hatur nuhun.",Neutral,Neutral,Negative
+3552,sun,"Tempat parkir sempit teuing, nika mobil kudu dipihapekeun ka lahan parkir nu aya di pentas hotel.",Negative,Negative,Neutral
+3563,sun,"Karak ge bieu nepi barangna, alus ning",Positive,Positive,Negative
+3601,bbc,"Ido toho, ibana manjaga kode",Neutral,Neutral,Negative
+3609,bbc,"Laho tu the peak tung mansai dao sian kota bandung, tarsongon na maol do lao tusi jala dalan tusi geleng jala margellok-gelok. Alai ho dang na lilu molo lao tusi alana tiap tekongan adong do signage molo laho tu the peak. Tung mansai uli do inganan i di angka na mangalului inganan na pasonanghon roha lumobi molo borngin tung man sai uli kota i.",Positive,Positive,Negative
+3616,bbc,"Baru jala adong, 5 sekat mangan siang kotak kotak mangan yooyee kotak bekal anti bocor 590.",Neutral,Neutral,Negative
+3633,bbc,"Agak mura mangalului inganan on, holan mangihuthon tudu-tudu dompak tonga ni kota. Annong di hambirang ni dalan tarbereng parkiran ni motor na agak godang, disima ingananni kafe on.  Ra kafe on  nian jarang do lungun, ribur hian na ro.",Positive,Positive,Negative
+3642,bbc,"Ahu pe gabe bingung do bah, pendukung ni tokko i hampir sudena sarupa holan na mamburai, mamfitnah, marhata-hata kasar, paboahon barita naso toho, mengutamahon emosi, pikkiranna dang hea dipangke.",Negative,Negative,Positive
+3655,bbc,Restoran seafood. Sipanganon na spesial ima gurappang na dipangan dohot kulit na. Molo di au hurang tabo. Kulit na lumayan karas. Panghobasion na somal  do.,Negative,Negative,Positive
+3680,bbc,"Ahu mandalani parmanganan on laho mangan borngin rap dohot dongan. Ahu mangido steak manuk na situtuna ahu lupa goarna. Daina mansai somal hian, dang mardai. Manukna tobal jalan karas dohot koring hian. Dangadong na istimewa.",Negative,Negative,Positive
+3721,bbc,"Tutung torus bapa, ribak-ribak ma parsadaan dohot hasadaan indonesia dohot retorikam",Negative,Negative,Neutral
+3763,bbc,"Manarita tu na proses manundati tikket, nungnga 43 ari alai dang ra di transfer. loket pe dangolo manghobasi.",Negative,Negative,Neutral
+3771,bbc,Tu hamu na mangalului parmangana na suasana romantis dang sala be tuson ma. Jala molo toru hamu pas-pasan pesan ma sipanganon na mura-mura. Unang olo dioto-otoi gambar na di buku sipanganon asa unang marsak. Sipanganon sukina untabo alai sai hera tuaha ma dao-dao macet tu son holan mangalului i. Di kota uncocok do ra. Panatapan ni Jogja borngin na maniop.,Negative,Negative,Positive
+3777,bbc,"Bandung tarbarita gabe inganan mambahen tahu lokal na mansai bagak, sada naumbagak boe dilului di lapo talaga. Halaki adong pabrikna sandiri di dalan Jendral Sudirman, alai  pabalgahon bisnis na gabe paradehon sipanganon. Adong marmassam sipilliton tahu. Mansai direkomendasihon tu akka nalomo rohana siallangon.",Positive,Positive,Negative
+3797,bbc,Daini sipanganonna somal hian dohot suasana dang istimewa gabe molo nga ro sahali tuson nga sae be.,Negative,Negative,Positive
+3821,bbc,Di indonesiaa sipilliton merek telepon seluler kan godang. Molo dang lomo rohana mamereng xiaomi mandalanhon karejona boe dipillit merek na asing. Diboan sonang pe.,Neutral,Neutral,Negative
+3825,bbc,Talipon sitioponna sega pas parjolo di galaki.,Negative,Negative,Neutral
+3828,bbc,"Horas botari inong, tarsingot tu parbue ni perbankan bank mandiri aha muse na boe hami urupi? Yogi",Neutral,Neutral,Negative
+3834,bbc,Ahu pajumpang dohot ibana di asrama inganan nami tinggal tingki mahasiswa najolo.,Neutral,Neutral,Positive
+3855,bbc,Oke. Nungnga hukirim sian pesan langsung,Neutral,Neutral,Negative
+3865,bbc,au lam sogo rohangku tu jne ala pangirimonna torus tarlambat.,Negative,Negative,Neutral
+3889,bbc,"Didokhon jam on anti air, alai holan dipakke marlange nga mate.",Negative,Negative,Neutral
+3893,bbc,"Sada sitaonon naimbaru ipe manipa  huta adat di Bajawa, Flores. Hatutungon na balga na masa ditikki 13/8 botari naeng pasudahon sude huta. Total 27 sian 33 jabu adat na adong suda di allang api raphon dohot sude cerita dohot sejarana.",Neutral,Neutral,Negative
+3902,bbc,"Nakkok Grab, hahana marbarita nattuari hona danggur batu di dalan, Juanda tikki lebaran hape anak ni donganna.",Neutral,Neutral,Negative
+3918,bbc,"Boasa boi di pasombu gedong di atas ni sunge, di dalan rumah sakit mandapothon onan Ciroyom, asing.",Negative,Negative,Neutral
+3952,bbc,"Inganan parkirna pasompithu, ro di motor pe ikkon dititiphon tu inganan parkir na adong di bariba ni hotel.",Negative,Negative,Neutral
+3953,bbc,"Alana skate park on dihaliangi inganan parpunguan na tung mansai denggan, tung so hea do ngolngolan panghilalaanhu",Positive,Positive,Negative
+3955,bbc,Nga adong be kode akses dohot pin hu.,Neutral,Neutral,Negative
+3956,bbc,"asli do indihome tung so marmusmus nuaeng, ahama labana gararon I tung mansai arga situtu pola parohon rimas/muruk.",Negative,Negative,Neutral
+3960,bbc,Segel na tutur nang pe adong otik sega. ,Negative,Negative,Neutral
+3964,bbc,Ai bias hian do iba mangida angka sampah na di pinggir ni dalan kota palangkaya i.,Negative,Negative,Neutral
+3974,bbc,Sipanganon di rumah sakit torus do dang tabo.,Negative,Negative,Positive

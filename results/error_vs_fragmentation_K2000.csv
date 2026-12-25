@@ -1,0 +1,13 @@
+Method,Quartile,Error_Rate_Pct,Regression_Rate_Pct
+Global_Freq,Q1 (Low Frag),15.45,2.38
+Global_Freq,Q2,21.21,7.47
+Global_Freq,Q3,21.5,9.6
+Global_Freq,Q4 (High Frag),28.1,14.1
+Uniform,Q1 (Low Frag),13.9,3.8
+Uniform,Q2,18.78,6.69
+Uniform,Q3,21.54,9.07
+Uniform,Q4 (High Frag),27.31,13.65
+FPOAP_g1.5,Q1 (Low Frag),14.44,3.88
+FPOAP_g1.5,Q2,18.04,6.01
+FPOAP_g1.5,Q3,22.34,9.32
+FPOAP_g1.5,Q4 (High Frag),25.6,12.5

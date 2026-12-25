@@ -1,0 +1,11 @@
+Metric,Comparison,Mean_Diff,95CI,t_stat,p_raw,p_Holm
+Test_MacroF1,Keep_All_Observed(9918) vs Full_Unpruned(250101),-0.352,"[-0.62, -0.08]",-3.634,0.0221,0.0663
+Test_MacroF1,Global_Freq(8000) vs Keep_All_Observed(9918),-0.916,"[-2.32, 0.48]",-1.818,0.1432,0.1432
+Test_MacroF1,FPOAP_g1.5(5000) vs Keep_All_Observed(9918),-1.722,"[-3.21, -0.24]",-3.223,0.0322,0.0663
+Test_MacroF1,Global_Freq(2000) vs Keep_All_Observed(9918),-3.427,"[-5.01, -1.84]",-6.001,0.0039,0.0195
+Test_MacroF1,FPOAP_g1.5(2000) vs Keep_All_Observed(9918),-2.791,"[-4.41, -1.17]",-4.794,0.0087,0.0348
+Seed_Fairness_Gap,FPOAP_g1.5(2000) vs Global_Freq(2000),-0.41,"[-4.45, 3.63]",-0.282,0.7921,1.0
+Seed_Fairness_Gap,FPOAP_g1.5(2000) vs Uniform(2000),0.458,"[-6.11, 7.02]",0.194,0.8559,1.0
+Seed_Fairness_Gap,FPOAP_g1.5(2000) vs VolWeight_SinglePass(2000),-1.496,"[-8.32, 5.32]",-0.609,0.5753,1.0
+Seed_Fairness_Gap,FPOAP_g1.5(2000) vs Keep_All_Observed(9918),-5.046,"[-8.41, -1.68]",-4.167,0.0141,0.0705
+Seed_Fairness_Gap,FPOAP_g1.5(2000) vs Full_Unpruned(250101),-4.184,"[-8.70, 0.33]",-2.573,0.0618,0.2472
